@@ -1,0 +1,1 @@
+"""taxiapp.repository — Tietokantaoperaatiot."""
